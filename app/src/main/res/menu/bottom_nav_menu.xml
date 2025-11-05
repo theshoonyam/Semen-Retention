@@ -1,0 +1,11 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_streak"
+        android:title="Streak"
+        android:icon="@android:drawable/ic_menu_my_calendar" />
+
+    <item
+        android:id="@+id/nav_posts"
+        android:title="Top Posts"
+        android:icon="@android:drawable/ic_menu_view" />
+</menu>
